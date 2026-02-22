@@ -1,6 +1,7 @@
 # VidFlow
 
 A lightweight React + TypeScript video hub built with Vite, Tailwind CSS and shadcn-ui. VidFlow is a small demo app for browsing and playing videos with an emphasis on accessibility and a modern UI.
+Demo Video Link:https://www.loom.com/share/7e9c649743ec4a8f9e41aa9f9525d3d8
 
 ## Key features
 
