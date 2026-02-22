@@ -78,13 +78,3 @@ If you see development-only tooling or branded assets (for example, a dev plugin
 ## Contributing
 
 Contributions, issues and feature requests are welcome. If you're making changes locally, open a branch and create a pull request.
-
-## License
-
-This project is provided as-is. Add a license file if you plan to publish or share this project publicly.
-
-If you'd like, I can also:
-
-- Add a license file (MIT recommended),
-- Create a short CONTRIBUTING.md,
-- Replace the placeholder favicon with a PNG or SVG you provide.
